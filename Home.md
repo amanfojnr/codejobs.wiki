@@ -9,10 +9,11 @@ To access all job listings
 ## codejobs api is a easy to use
 
 Here we go. 
-### Jobs
+## Jobs
 * Endpoint :  https://codejobs.herokuapp.com/api/jobs/?format=json
 * Allow: GET, POST
 * Sample Response
+
 ```
 [
     {
@@ -42,12 +43,12 @@ Here we go.
  ]
 ```
 
-### Companies
+## Companies
 * Endpoint :  https://codejobs.herokuapp.com/api/companies/?format=json
 * Allow: GET, POST
 * Sample Response
-  #### GET
-  ```
+  ### GET
+```
   [
     {
         "name": "Thor Inc",
@@ -73,7 +74,7 @@ Here we go.
 ]
 ```
 
-#### POST
+###  POST
 Create a new company, note only a registered user can create a new company profile and only one.
 * Sample Post
 ```
