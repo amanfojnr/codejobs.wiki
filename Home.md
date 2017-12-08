@@ -11,9 +11,9 @@ To access all job listings
 Here we go. 
 ## Jobs
 * Endpoint :  https://codejobs.herokuapp.com/api/jobs/?format=json
-* Allow: GET, POST
+* Allow: GET, POST, OPTIONS, HEAD 
 * Sample Response
-
+### GET
 ```
 [
     {
@@ -45,7 +45,7 @@ Here we go.
 
 ## Companies
 * Endpoint :  https://codejobs.herokuapp.com/api/companies/?format=json
-* Allow: GET, POST
+* Allow: GET, POST, HEAD, OPTIONS
 * Sample Response
   ### GET
 ```
@@ -75,12 +75,13 @@ Here we go.
 ```
 
 ###  POST
-Create a new company, note only a registered user can create a new company profile and only one.
+* Create a new company, note only a registered user can create a new company profile and only one.
+* Use only valid URLs
 * Sample Post
 ```
 {
-    "name": "",
-    "short_description": "",
-    "official_website": "",
+    "name": "Apple Inc",
+    "short_description": "We make fancy phones in America",
+    "official_website": "https://apple.com",
 }
 ```
